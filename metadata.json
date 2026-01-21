@@ -1,0 +1,7 @@
+{
+  "name": "SigFlex Japan Travel Guide 2026",
+  "description": "An interactive digital ebook for elite Japan travel experiences, providing essential tips on visa, transportation, and culture for 2026.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
